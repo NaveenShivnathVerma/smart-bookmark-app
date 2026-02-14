@@ -4,6 +4,8 @@ Smart Bookmark App is a simple real-time bookmark manager built using Next.js an
 It allows users to sign in with Google, save their favorite links, and access them securely
 from anywhere with instant real-time updates.
 
+Live Demo: https://smart-bookmark-app-brown.vercel.app
+
 ## Features
 
 - Google login using OAuth (no email/password needed)
